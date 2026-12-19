@@ -1,0 +1,17 @@
+method classify(x: int, verbose: bool)
+begin
+    if verbose then
+        if x < 0 then print("negative");
+        else print("nonnegative");
+
+    if x == 0 then begin
+        print("zero");
+    end;
+    else begin
+        if verbose then begin
+            print("magnitude");
+            print(abs(x));
+        end;
+        print("done");
+    end;
+end;

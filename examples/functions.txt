@@ -1,0 +1,17 @@
+method read(): int;
+method log(message: string, value);
+
+method reset()
+begin
+end;
+
+method choose(flag: bool, a, b)
+begin
+    if flag then choose := a;
+    else choose := b;
+end;
+
+method firstRow(table: array[,] of Pixel): array[] of Pixel
+begin
+    firstRow := table[0];
+end;

@@ -1,0 +1,14 @@
+method square(n: int): int
+begin
+    square := n * n;
+end;
+
+method main()
+var
+    x, y: int;
+begin
+    x := 3;
+    y := square(x) + 2;
+    if y > 10 then print(y);
+    else print(0);
+end;

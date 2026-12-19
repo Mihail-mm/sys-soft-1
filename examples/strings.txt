@@ -1,0 +1,18 @@
+method countDigits(text: string): int
+var
+    i, count: int;
+    c: char;
+begin
+    i := count := 0;
+    while i < len(text) do begin
+        c := text[i];
+        if c >= '0' && c <= '9' then count := count + 1;
+        i := i + 1;
+    end;
+    countDigits := count;
+end;
+
+method main()
+begin
+    print(countDigits("Room \"B-204\""));
+end;

@@ -1,0 +1,399 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "FuncDef",
+      "value": "search",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 14,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "items",
+              "line": 1,
+              "column": 14
+            },
+            {
+              "type": "Arg",
+              "value": "n",
+              "line": 1,
+              "column": 21
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 3,
+          "column": 0,
+          "children": [
+            {
+              "type": "Variables",
+              "line": 2,
+              "column": 0,
+              "children": [
+                {
+                  "type": "Declaration",
+                  "line": 2,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "i",
+                      "line": 2,
+                      "column": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Block",
+              "line": 3,
+              "column": 0,
+              "children": [
+                {
+                  "type": "ExprStatement",
+                  "line": 4,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 4,
+                      "column": 6,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "i",
+                          "line": 4,
+                          "column": 4
+                        },
+                        {
+                          "type": "Dec",
+                          "role": "rhs",
+                          "value": "0",
+                          "line": 4,
+                          "column": 9
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Loop",
+                  "value": "while",
+                  "line": 5,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "role": "cond",
+                      "value": "<",
+                      "line": 5,
+                      "column": 12,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "i",
+                          "line": 5,
+                          "column": 10
+                        },
+                        {
+                          "type": "Place",
+                          "role": "rhs",
+                          "value": "n",
+                          "line": 5,
+                          "column": 14
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Block",
+                      "role": "body",
+                      "line": 5,
+                      "column": 19,
+                      "children": [
+                        {
+                          "type": "If",
+                          "line": 6,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Binary",
+                              "role": "cond",
+                              "value": "==",
+                              "line": 6,
+                              "column": 20,
+                              "children": [
+                                {
+                                  "type": "Index",
+                                  "role": "lhs",
+                                  "line": 6,
+                                  "column": 11,
+                                  "children": [
+                                    {
+                                      "type": "Place",
+                                      "role": "target",
+                                      "value": "items",
+                                      "line": 6,
+                                      "column": 11
+                                    },
+                                    {
+                                      "type": "Indices",
+                                      "line": 6,
+                                      "column": 17,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "value": "i",
+                                          "line": 6,
+                                          "column": 17
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Dec",
+                                  "role": "rhs",
+                                  "value": "0",
+                                  "line": 6,
+                                  "column": 23
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Break",
+                              "role": "then",
+                              "line": 6,
+                              "column": 30
+                            }
+                          ]
+                        },
+                        {
+                          "type": "ExprStatement",
+                          "line": 7,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Binary",
+                              "value": ":=",
+                              "line": 7,
+                              "column": 10,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "lhs",
+                                  "value": "i",
+                                  "line": 7,
+                                  "column": 8
+                                },
+                                {
+                                  "type": "Binary",
+                                  "role": "rhs",
+                                  "value": "+",
+                                  "line": 7,
+                                  "column": 15,
+                                  "children": [
+                                    {
+                                      "type": "Place",
+                                      "role": "lhs",
+                                      "value": "i",
+                                      "line": 7,
+                                      "column": 13
+                                    },
+                                    {
+                                      "type": "Dec",
+                                      "role": "rhs",
+                                      "value": "1",
+                                      "line": 7,
+                                      "column": 17
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Repeat",
+                  "value": "while",
+                  "line": 9,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "ExprStatement",
+                      "role": "body",
+                      "line": 9,
+                      "column": 11,
+                      "children": [
+                        {
+                          "type": "Binary",
+                          "value": ":=",
+                          "line": 9,
+                          "column": 13,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "lhs",
+                              "value": "i",
+                              "line": 9,
+                              "column": 11
+                            },
+                            {
+                              "type": "Binary",
+                              "role": "rhs",
+                              "value": "-",
+                              "line": 9,
+                              "column": 18,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "lhs",
+                                  "value": "i",
+                                  "line": 9,
+                                  "column": 16
+                                },
+                                {
+                                  "type": "Dec",
+                                  "role": "rhs",
+                                  "value": "1",
+                                  "line": 9,
+                                  "column": 20
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Binary",
+                      "role": "cond",
+                      "value": ">",
+                      "line": 9,
+                      "column": 31,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "i",
+                          "line": 9,
+                          "column": 29
+                        },
+                        {
+                          "type": "Dec",
+                          "role": "rhs",
+                          "value": "0",
+                          "line": 9,
+                          "column": 33
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Repeat",
+                  "value": "until",
+                  "line": 10,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Block",
+                      "role": "body",
+                      "line": 10,
+                      "column": 11,
+                      "children": [
+                        {
+                          "type": "ExprStatement",
+                          "line": 11,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Binary",
+                              "value": ":=",
+                              "line": 11,
+                              "column": 10,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "lhs",
+                                  "value": "i",
+                                  "line": 11,
+                                  "column": 8
+                                },
+                                {
+                                  "type": "Binary",
+                                  "role": "rhs",
+                                  "value": "+",
+                                  "line": 11,
+                                  "column": 15,
+                                  "children": [
+                                    {
+                                      "type": "Place",
+                                      "role": "lhs",
+                                      "value": "i",
+                                      "line": 11,
+                                      "column": 13
+                                    },
+                                    {
+                                      "type": "Dec",
+                                      "role": "rhs",
+                                      "value": "1",
+                                      "line": 11,
+                                      "column": 17
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Binary",
+                      "role": "cond",
+                      "value": ">=",
+                      "line": 12,
+                      "column": 17,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "i",
+                          "line": 12,
+                          "column": 15
+                        },
+                        {
+                          "type": "Place",
+                          "role": "rhs",
+                          "value": "n",
+                          "line": 12,
+                          "column": 20
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

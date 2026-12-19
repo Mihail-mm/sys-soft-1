@@ -1,0 +1,406 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "FuncDef",
+      "value": "classify",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 16,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "x",
+              "line": 1,
+              "column": 16,
+              "children": [
+                {
+                  "type": "BuiltinType",
+                  "role": "type",
+                  "value": "int",
+                  "line": 1,
+                  "column": 19
+                }
+              ]
+            },
+            {
+              "type": "Arg",
+              "value": "verbose",
+              "line": 1,
+              "column": 24,
+              "children": [
+                {
+                  "type": "BuiltinType",
+                  "role": "type",
+                  "value": "bool",
+                  "line": 1,
+                  "column": 33
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 2,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 2,
+              "column": 0,
+              "children": [
+                {
+                  "type": "If",
+                  "line": 3,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Place",
+                      "role": "cond",
+                      "value": "verbose",
+                      "line": 3,
+                      "column": 7
+                    },
+                    {
+                      "type": "If",
+                      "role": "then",
+                      "line": 4,
+                      "column": 8,
+                      "children": [
+                        {
+                          "type": "Binary",
+                          "role": "cond",
+                          "value": "<",
+                          "line": 4,
+                          "column": 13,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "lhs",
+                              "value": "x",
+                              "line": 4,
+                              "column": 11
+                            },
+                            {
+                              "type": "Dec",
+                              "role": "rhs",
+                              "value": "0",
+                              "line": 4,
+                              "column": 15
+                            }
+                          ]
+                        },
+                        {
+                          "type": "ExprStatement",
+                          "role": "then",
+                          "line": 4,
+                          "column": 22,
+                          "children": [
+                            {
+                              "type": "Call",
+                              "line": 4,
+                              "column": 22,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "callee",
+                                  "value": "print",
+                                  "line": 4,
+                                  "column": 22
+                                },
+                                {
+                                  "type": "CallArgs",
+                                  "line": 4,
+                                  "column": 28,
+                                  "children": [
+                                    {
+                                      "type": "String",
+                                      "value": "\"negative\"",
+                                      "line": 4,
+                                      "column": 28
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "ExprStatement",
+                          "role": "else",
+                          "line": 5,
+                          "column": 13,
+                          "children": [
+                            {
+                              "type": "Call",
+                              "line": 5,
+                              "column": 13,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "callee",
+                                  "value": "print",
+                                  "line": 5,
+                                  "column": 13
+                                },
+                                {
+                                  "type": "CallArgs",
+                                  "line": 5,
+                                  "column": 19,
+                                  "children": [
+                                    {
+                                      "type": "String",
+                                      "value": "\"nonnegative\"",
+                                      "line": 5,
+                                      "column": 19
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "If",
+                  "line": 7,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "role": "cond",
+                      "value": "==",
+                      "line": 7,
+                      "column": 9,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "x",
+                          "line": 7,
+                          "column": 7
+                        },
+                        {
+                          "type": "Dec",
+                          "role": "rhs",
+                          "value": "0",
+                          "line": 7,
+                          "column": 12
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Block",
+                      "role": "then",
+                      "line": 7,
+                      "column": 19,
+                      "children": [
+                        {
+                          "type": "ExprStatement",
+                          "line": 8,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Call",
+                              "line": 8,
+                              "column": 8,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "callee",
+                                  "value": "print",
+                                  "line": 8,
+                                  "column": 8
+                                },
+                                {
+                                  "type": "CallArgs",
+                                  "line": 8,
+                                  "column": 14,
+                                  "children": [
+                                    {
+                                      "type": "String",
+                                      "value": "\"zero\"",
+                                      "line": 8,
+                                      "column": 14
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "Block",
+                      "role": "else",
+                      "line": 10,
+                      "column": 9,
+                      "children": [
+                        {
+                          "type": "If",
+                          "line": 11,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "cond",
+                              "value": "verbose",
+                              "line": 11,
+                              "column": 11
+                            },
+                            {
+                              "type": "Block",
+                              "role": "then",
+                              "line": 11,
+                              "column": 24,
+                              "children": [
+                                {
+                                  "type": "ExprStatement",
+                                  "line": 12,
+                                  "column": 12,
+                                  "children": [
+                                    {
+                                      "type": "Call",
+                                      "line": 12,
+                                      "column": 12,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "role": "callee",
+                                          "value": "print",
+                                          "line": 12,
+                                          "column": 12
+                                        },
+                                        {
+                                          "type": "CallArgs",
+                                          "line": 12,
+                                          "column": 18,
+                                          "children": [
+                                            {
+                                              "type": "String",
+                                              "value": "\"magnitude\"",
+                                              "line": 12,
+                                              "column": 18
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "ExprStatement",
+                                  "line": 13,
+                                  "column": 12,
+                                  "children": [
+                                    {
+                                      "type": "Call",
+                                      "line": 13,
+                                      "column": 12,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "role": "callee",
+                                          "value": "print",
+                                          "line": 13,
+                                          "column": 12
+                                        },
+                                        {
+                                          "type": "CallArgs",
+                                          "line": 13,
+                                          "column": 18,
+                                          "children": [
+                                            {
+                                              "type": "Call",
+                                              "line": 13,
+                                              "column": 18,
+                                              "children": [
+                                                {
+                                                  "type": "Place",
+                                                  "role": "callee",
+                                                  "value": "abs",
+                                                  "line": 13,
+                                                  "column": 18
+                                                },
+                                                {
+                                                  "type": "CallArgs",
+                                                  "line": 13,
+                                                  "column": 22,
+                                                  "children": [
+                                                    {
+                                                      "type": "Place",
+                                                      "value": "x",
+                                                      "line": 13,
+                                                      "column": 22
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "ExprStatement",
+                          "line": 15,
+                          "column": 8,
+                          "children": [
+                            {
+                              "type": "Call",
+                              "line": 15,
+                              "column": 8,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "callee",
+                                  "value": "print",
+                                  "line": 15,
+                                  "column": 8
+                                },
+                                {
+                                  "type": "CallArgs",
+                                  "line": 15,
+                                  "column": 14,
+                                  "children": [
+                                    {
+                                      "type": "String",
+                                      "value": "\"done\"",
+                                      "line": 15,
+                                      "column": 14
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

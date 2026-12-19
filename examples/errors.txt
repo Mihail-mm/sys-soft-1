@@ -1,0 +1,6 @@
+method bad()
+begin
+    x := ;
+    y := 0b102;
+    f('xx');
+end;

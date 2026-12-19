@@ -1,0 +1,349 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "Prototype",
+      "value": "read",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 12
+        },
+        {
+          "type": "ReturnType",
+          "line": 1,
+          "column": 15,
+          "children": [
+            {
+              "type": "BuiltinType",
+              "value": "int",
+              "line": 1,
+              "column": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Prototype",
+      "value": "log",
+      "line": 2,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 2,
+          "column": 11,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "message",
+              "line": 2,
+              "column": 11,
+              "children": [
+                {
+                  "type": "BuiltinType",
+                  "role": "type",
+                  "value": "string",
+                  "line": 2,
+                  "column": 20
+                }
+              ]
+            },
+            {
+              "type": "Arg",
+              "value": "value",
+              "line": 2,
+              "column": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FuncDef",
+      "value": "reset",
+      "line": 4,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 4,
+          "column": 13
+        },
+        {
+          "type": "Body",
+          "line": 5,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 5,
+              "column": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FuncDef",
+      "value": "choose",
+      "line": 8,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 8,
+          "column": 14,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "flag",
+              "line": 8,
+              "column": 14,
+              "children": [
+                {
+                  "type": "BuiltinType",
+                  "role": "type",
+                  "value": "bool",
+                  "line": 8,
+                  "column": 20
+                }
+              ]
+            },
+            {
+              "type": "Arg",
+              "value": "a",
+              "line": 8,
+              "column": 26
+            },
+            {
+              "type": "Arg",
+              "value": "b",
+              "line": 8,
+              "column": 29
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 9,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 9,
+              "column": 0,
+              "children": [
+                {
+                  "type": "If",
+                  "line": 10,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Place",
+                      "role": "cond",
+                      "value": "flag",
+                      "line": 10,
+                      "column": 7
+                    },
+                    {
+                      "type": "ExprStatement",
+                      "role": "then",
+                      "line": 10,
+                      "column": 17,
+                      "children": [
+                        {
+                          "type": "Binary",
+                          "value": ":=",
+                          "line": 10,
+                          "column": 24,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "lhs",
+                              "value": "choose",
+                              "line": 10,
+                              "column": 17
+                            },
+                            {
+                              "type": "Place",
+                              "role": "rhs",
+                              "value": "a",
+                              "line": 10,
+                              "column": 27
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "ExprStatement",
+                      "role": "else",
+                      "line": 11,
+                      "column": 9,
+                      "children": [
+                        {
+                          "type": "Binary",
+                          "value": ":=",
+                          "line": 11,
+                          "column": 16,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "lhs",
+                              "value": "choose",
+                              "line": 11,
+                              "column": 9
+                            },
+                            {
+                              "type": "Place",
+                              "role": "rhs",
+                              "value": "b",
+                              "line": 11,
+                              "column": 19
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FuncDef",
+      "value": "firstRow",
+      "line": 14,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 14,
+          "column": 16,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "table",
+              "line": 14,
+              "column": 16,
+              "children": [
+                {
+                  "type": "ArrayType",
+                  "role": "type",
+                  "value": "2",
+                  "line": 14,
+                  "column": 23,
+                  "children": [
+                    {
+                      "type": "CustomType",
+                      "role": "element",
+                      "value": "Pixel",
+                      "line": 14,
+                      "column": 35
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ReturnType",
+          "line": 14,
+          "column": 43,
+          "children": [
+            {
+              "type": "ArrayType",
+              "value": "1",
+              "line": 14,
+              "column": 43,
+              "children": [
+                {
+                  "type": "CustomType",
+                  "role": "element",
+                  "value": "Pixel",
+                  "line": 14,
+                  "column": 54
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 15,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 15,
+              "column": 0,
+              "children": [
+                {
+                  "type": "ExprStatement",
+                  "line": 16,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 16,
+                      "column": 13,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "firstRow",
+                          "line": 16,
+                          "column": 4
+                        },
+                        {
+                          "type": "Index",
+                          "role": "rhs",
+                          "line": 16,
+                          "column": 16,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "target",
+                              "value": "table",
+                              "line": 16,
+                              "column": 16
+                            },
+                            {
+                              "type": "Indices",
+                              "line": 16,
+                              "column": 22,
+                              "children": [
+                                {
+                                  "type": "Dec",
+                                  "value": "0",
+                                  "line": 16,
+                                  "column": 22
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

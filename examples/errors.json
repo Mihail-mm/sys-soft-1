@@ -1,0 +1,49 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "FuncDef",
+      "value": "bad",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 11
+        },
+        {
+          "type": "Body",
+          "line": 2,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 2,
+              "column": 0,
+              "children": [
+                {
+                  "type": "Error",
+                  "line": 3,
+                  "column": 4
+                },
+                {
+                  "type": "Error",
+                  "line": 4,
+                  "column": 4
+                },
+                {
+                  "type": "Error",
+                  "line": 5,
+                  "column": 4
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

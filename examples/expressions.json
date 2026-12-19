@@ -1,0 +1,501 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "FuncDef",
+      "value": "compute",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 15
+        },
+        {
+          "type": "Body",
+          "line": 2,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 2,
+              "column": 0,
+              "children": [
+                {
+                  "type": "ExprStatement",
+                  "line": 3,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 3,
+                      "column": 6,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "a",
+                          "line": 3,
+                          "column": 4
+                        },
+                        {
+                          "type": "Binary",
+                          "role": "rhs",
+                          "value": ":=",
+                          "line": 3,
+                          "column": 11,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "lhs",
+                              "value": "b",
+                              "line": 3,
+                              "column": 9
+                            },
+                            {
+                              "type": "Binary",
+                              "role": "rhs",
+                              "value": "+",
+                              "line": 3,
+                              "column": 17,
+                              "children": [
+                                {
+                                  "type": "Unary",
+                                  "role": "lhs",
+                                  "value": "-",
+                                  "line": 3,
+                                  "column": 14,
+                                  "children": [
+                                    {
+                                      "type": "Dec",
+                                      "value": "2",
+                                      "line": 3,
+                                      "column": 15
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Binary",
+                                  "role": "rhs",
+                                  "value": "%",
+                                  "line": 3,
+                                  "column": 36,
+                                  "children": [
+                                    {
+                                      "type": "Binary",
+                                      "role": "lhs",
+                                      "value": "/",
+                                      "line": 3,
+                                      "column": 32,
+                                      "children": [
+                                        {
+                                          "type": "Binary",
+                                          "role": "lhs",
+                                          "value": "*",
+                                          "line": 3,
+                                          "column": 22,
+                                          "children": [
+                                            {
+                                              "type": "Unary",
+                                              "role": "lhs",
+                                              "value": "+",
+                                              "line": 3,
+                                              "column": 19,
+                                              "children": [
+                                                {
+                                                  "type": "Dec",
+                                                  "value": "3",
+                                                  "line": 3,
+                                                  "column": 20
+                                                }
+                                              ]
+                                            },
+                                            {
+                                              "type": "Braces",
+                                              "role": "rhs",
+                                              "line": 3,
+                                              "column": 24,
+                                              "children": [
+                                                {
+                                                  "type": "Binary",
+                                                  "value": "-",
+                                                  "line": 3,
+                                                  "column": 27,
+                                                  "children": [
+                                                    {
+                                                      "type": "Dec",
+                                                      "role": "lhs",
+                                                      "value": "4",
+                                                      "line": 3,
+                                                      "column": 25
+                                                    },
+                                                    {
+                                                      "type": "Dec",
+                                                      "role": "rhs",
+                                                      "value": "1",
+                                                      "line": 3,
+                                                      "column": 29
+                                                    }
+                                                  ]
+                                                }
+                                              ]
+                                            }
+                                          ]
+                                        },
+                                        {
+                                          "type": "Dec",
+                                          "role": "rhs",
+                                          "value": "2",
+                                          "line": 3,
+                                          "column": 34
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "Dec",
+                                      "role": "rhs",
+                                      "value": "5",
+                                      "line": 3,
+                                      "column": 38
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 4,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 4,
+                      "column": 9,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "mask",
+                          "line": 4,
+                          "column": 4
+                        },
+                        {
+                          "type": "Binary",
+                          "role": "rhs",
+                          "value": "|",
+                          "line": 4,
+                          "column": 26,
+                          "children": [
+                            {
+                              "type": "Binary",
+                              "role": "lhs",
+                              "value": "&",
+                              "line": 4,
+                              "column": 18,
+                              "children": [
+                                {
+                                  "type": "Unary",
+                                  "role": "lhs",
+                                  "value": "~",
+                                  "line": 4,
+                                  "column": 12,
+                                  "children": [
+                                    {
+                                      "type": "Hex",
+                                      "value": "0xAf",
+                                      "line": 4,
+                                      "column": 13
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Bits",
+                                  "role": "rhs",
+                                  "value": "0b101",
+                                  "line": 4,
+                                  "column": 20
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Binary",
+                              "role": "rhs",
+                              "value": "^",
+                              "line": 4,
+                              "column": 30,
+                              "children": [
+                                {
+                                  "type": "Dec",
+                                  "role": "lhs",
+                                  "value": "1",
+                                  "line": 4,
+                                  "column": 28
+                                },
+                                {
+                                  "type": "Binary",
+                                  "role": "rhs",
+                                  "value": ">>",
+                                  "line": 4,
+                                  "column": 39,
+                                  "children": [
+                                    {
+                                      "type": "Binary",
+                                      "role": "lhs",
+                                      "value": "<<",
+                                      "line": 4,
+                                      "column": 34,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "role": "lhs",
+                                          "value": "a",
+                                          "line": 4,
+                                          "column": 32
+                                        },
+                                        {
+                                          "type": "Dec",
+                                          "role": "rhs",
+                                          "value": "2",
+                                          "line": 4,
+                                          "column": 37
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "Dec",
+                                      "role": "rhs",
+                                      "value": "1",
+                                      "line": 4,
+                                      "column": 42
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 5,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 5,
+                      "column": 7,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "ok",
+                          "line": 5,
+                          "column": 4
+                        },
+                        {
+                          "type": "Binary",
+                          "role": "rhs",
+                          "value": "||",
+                          "line": 5,
+                          "column": 27,
+                          "children": [
+                            {
+                              "type": "Binary",
+                              "role": "lhs",
+                              "value": "&&",
+                              "line": 5,
+                              "column": 17,
+                              "children": [
+                                {
+                                  "type": "Unary",
+                                  "role": "lhs",
+                                  "value": "!",
+                                  "line": 5,
+                                  "column": 10,
+                                  "children": [
+                                    {
+                                      "type": "Bool",
+                                      "value": "false",
+                                      "line": 5,
+                                      "column": 11
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Binary",
+                                  "role": "rhs",
+                                  "value": "!=",
+                                  "line": 5,
+                                  "column": 22,
+                                  "children": [
+                                    {
+                                      "type": "Place",
+                                      "role": "lhs",
+                                      "value": "a",
+                                      "line": 5,
+                                      "column": 20
+                                    },
+                                    {
+                                      "type": "Place",
+                                      "role": "rhs",
+                                      "value": "b",
+                                      "line": 5,
+                                      "column": 25
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Binary",
+                              "role": "rhs",
+                              "value": "<=",
+                              "line": 5,
+                              "column": 32,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "lhs",
+                                  "value": "a",
+                                  "line": 5,
+                                  "column": 30
+                                },
+                                {
+                                  "type": "Place",
+                                  "role": "rhs",
+                                  "value": "b",
+                                  "line": 5,
+                                  "column": 35
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 6,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Call",
+                      "line": 6,
+                      "column": 4,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "callee",
+                          "value": "print",
+                          "line": 6,
+                          "column": 4
+                        },
+                        {
+                          "type": "CallArgs",
+                          "line": 6,
+                          "column": 10,
+                          "children": [
+                            {
+                              "type": "String",
+                              "value": "\"say \\\"hi\\\" \\\\ path\"",
+                              "line": 6,
+                              "column": 10
+                            },
+                            {
+                              "type": "Index",
+                              "line": 6,
+                              "column": 32,
+                              "children": [
+                                {
+                                  "type": "Call",
+                                  "role": "target",
+                                  "line": 6,
+                                  "column": 32,
+                                  "children": [
+                                    {
+                                      "type": "Call",
+                                      "role": "callee",
+                                      "line": 6,
+                                      "column": 32,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "role": "callee",
+                                          "value": "factory",
+                                          "line": 6,
+                                          "column": 32
+                                        },
+                                        {
+                                          "type": "CallArgs",
+                                          "line": 6,
+                                          "column": 40
+                                        }
+                                      ]
+                                    },
+                                    {
+                                      "type": "CallArgs",
+                                      "line": 6,
+                                      "column": 42,
+                                      "children": [
+                                        {
+                                          "type": "Place",
+                                          "value": "a",
+                                          "line": 6,
+                                          "column": 42
+                                        },
+                                        {
+                                          "type": "Place",
+                                          "value": "b",
+                                          "line": 6,
+                                          "column": 45
+                                        }
+                                      ]
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "Indices",
+                                  "line": 6,
+                                  "column": 48,
+                                  "children": [
+                                    {
+                                      "type": "Dec",
+                                      "value": "0",
+                                      "line": 6,
+                                      "column": 48
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

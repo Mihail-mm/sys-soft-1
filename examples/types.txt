@@ -1,0 +1,16 @@
+method notify(text: string, value);
+method visit(grid: array[,] of Cell, row: array[] of int): bool
+var
+    flags: array[] of array[] of byte;
+    i: uint;
+    a: long;
+    b: ulong;
+    ch: char;
+    tmp;
+begin
+    ch := 'Я';
+    tmp := grid[i, 0];
+    flags[0][i] := row[i];
+    notify("cell", tmp);
+    visit := true;
+end;

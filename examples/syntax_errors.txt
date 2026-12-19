@@ -1,0 +1,8 @@
+method broken(items: array[] of int)
+begin
+    items[1 + ] := 0;
+    print(1, );
+    if then print("missing condition");
+    x := 2 * ;
+    print("after errors");
+end;

@@ -1,0 +1,7 @@
+method compute()
+begin
+    a := b := -2 + +3 * (4 - 1) / 2 % 5;
+    mask := ~0xAf & 0b101 | 1 ^ a << 2 >> 1;
+    ok := !false && a != b || a <= b;
+    print("say \"hi\" \\ path", factory()(a, b)[0]);
+end;

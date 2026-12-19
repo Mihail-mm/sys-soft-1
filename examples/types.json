@@ -1,0 +1,517 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "Prototype",
+      "value": "notify",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 14,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "text",
+              "line": 1,
+              "column": 14,
+              "children": [
+                {
+                  "type": "BuiltinType",
+                  "role": "type",
+                  "value": "string",
+                  "line": 1,
+                  "column": 20
+                }
+              ]
+            },
+            {
+              "type": "Arg",
+              "value": "value",
+              "line": 1,
+              "column": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "FuncDef",
+      "value": "visit",
+      "line": 2,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 2,
+          "column": 13,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "grid",
+              "line": 2,
+              "column": 13,
+              "children": [
+                {
+                  "type": "ArrayType",
+                  "role": "type",
+                  "value": "2",
+                  "line": 2,
+                  "column": 19,
+                  "children": [
+                    {
+                      "type": "CustomType",
+                      "role": "element",
+                      "value": "Cell",
+                      "line": 2,
+                      "column": 31
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Arg",
+              "value": "row",
+              "line": 2,
+              "column": 37,
+              "children": [
+                {
+                  "type": "ArrayType",
+                  "role": "type",
+                  "value": "1",
+                  "line": 2,
+                  "column": 42,
+                  "children": [
+                    {
+                      "type": "BuiltinType",
+                      "role": "element",
+                      "value": "int",
+                      "line": 2,
+                      "column": 53
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ReturnType",
+          "line": 2,
+          "column": 59,
+          "children": [
+            {
+              "type": "BuiltinType",
+              "value": "bool",
+              "line": 2,
+              "column": 59
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 10,
+          "column": 0,
+          "children": [
+            {
+              "type": "Variables",
+              "line": 3,
+              "column": 0,
+              "children": [
+                {
+                  "type": "Declaration",
+                  "line": 4,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "flags",
+                      "line": 4,
+                      "column": 4
+                    },
+                    {
+                      "type": "ArrayType",
+                      "role": "type",
+                      "value": "1",
+                      "line": 4,
+                      "column": 11,
+                      "children": [
+                        {
+                          "type": "ArrayType",
+                          "role": "element",
+                          "value": "1",
+                          "line": 4,
+                          "column": 22,
+                          "children": [
+                            {
+                              "type": "BuiltinType",
+                              "role": "element",
+                              "value": "byte",
+                              "line": 4,
+                              "column": 33
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "Declaration",
+                  "line": 5,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "i",
+                      "line": 5,
+                      "column": 4
+                    },
+                    {
+                      "type": "BuiltinType",
+                      "role": "type",
+                      "value": "uint",
+                      "line": 5,
+                      "column": 7
+                    }
+                  ]
+                },
+                {
+                  "type": "Declaration",
+                  "line": 6,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "a",
+                      "line": 6,
+                      "column": 4
+                    },
+                    {
+                      "type": "BuiltinType",
+                      "role": "type",
+                      "value": "long",
+                      "line": 6,
+                      "column": 7
+                    }
+                  ]
+                },
+                {
+                  "type": "Declaration",
+                  "line": 7,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "b",
+                      "line": 7,
+                      "column": 4
+                    },
+                    {
+                      "type": "BuiltinType",
+                      "role": "type",
+                      "value": "ulong",
+                      "line": 7,
+                      "column": 7
+                    }
+                  ]
+                },
+                {
+                  "type": "Declaration",
+                  "line": 8,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "ch",
+                      "line": 8,
+                      "column": 4
+                    },
+                    {
+                      "type": "BuiltinType",
+                      "role": "type",
+                      "value": "char",
+                      "line": 8,
+                      "column": 8
+                    }
+                  ]
+                },
+                {
+                  "type": "Declaration",
+                  "line": 9,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Name",
+                      "value": "tmp",
+                      "line": 9,
+                      "column": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Block",
+              "line": 10,
+              "column": 0,
+              "children": [
+                {
+                  "type": "ExprStatement",
+                  "line": 11,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 11,
+                      "column": 7,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "ch",
+                          "line": 11,
+                          "column": 4
+                        },
+                        {
+                          "type": "Char",
+                          "role": "rhs",
+                          "value": "'Я'",
+                          "line": 11,
+                          "column": 10
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 12,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 12,
+                      "column": 8,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "tmp",
+                          "line": 12,
+                          "column": 4
+                        },
+                        {
+                          "type": "Index",
+                          "role": "rhs",
+                          "line": 12,
+                          "column": 11,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "target",
+                              "value": "grid",
+                              "line": 12,
+                              "column": 11
+                            },
+                            {
+                              "type": "Indices",
+                              "line": 12,
+                              "column": 16,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "value": "i",
+                                  "line": 12,
+                                  "column": 16
+                                },
+                                {
+                                  "type": "Dec",
+                                  "value": "0",
+                                  "line": 12,
+                                  "column": 19
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 13,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 13,
+                      "column": 16,
+                      "children": [
+                        {
+                          "type": "Index",
+                          "role": "lhs",
+                          "line": 13,
+                          "column": 4,
+                          "children": [
+                            {
+                              "type": "Index",
+                              "role": "target",
+                              "line": 13,
+                              "column": 4,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "role": "target",
+                                  "value": "flags",
+                                  "line": 13,
+                                  "column": 4
+                                },
+                                {
+                                  "type": "Indices",
+                                  "line": 13,
+                                  "column": 10,
+                                  "children": [
+                                    {
+                                      "type": "Dec",
+                                      "value": "0",
+                                      "line": 13,
+                                      "column": 10
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "Indices",
+                              "line": 13,
+                              "column": 13,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "value": "i",
+                                  "line": 13,
+                                  "column": 13
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "Index",
+                          "role": "rhs",
+                          "line": 13,
+                          "column": 19,
+                          "children": [
+                            {
+                              "type": "Place",
+                              "role": "target",
+                              "value": "row",
+                              "line": 13,
+                              "column": 19
+                            },
+                            {
+                              "type": "Indices",
+                              "line": 13,
+                              "column": 23,
+                              "children": [
+                                {
+                                  "type": "Place",
+                                  "value": "i",
+                                  "line": 13,
+                                  "column": 23
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 14,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Call",
+                      "line": 14,
+                      "column": 4,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "callee",
+                          "value": "notify",
+                          "line": 14,
+                          "column": 4
+                        },
+                        {
+                          "type": "CallArgs",
+                          "line": 14,
+                          "column": 11,
+                          "children": [
+                            {
+                              "type": "String",
+                              "value": "\"cell\"",
+                              "line": 14,
+                              "column": 11
+                            },
+                            {
+                              "type": "Place",
+                              "value": "tmp",
+                              "line": 14,
+                              "column": 19
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 15,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Binary",
+                      "value": ":=",
+                      "line": 15,
+                      "column": 10,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "lhs",
+                          "value": "visit",
+                          "line": 15,
+                          "column": 4
+                        },
+                        {
+                          "type": "Bool",
+                          "role": "rhs",
+                          "value": "true",
+                          "line": 15,
+                          "column": 13
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

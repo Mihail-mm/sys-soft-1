@@ -1,0 +1,10 @@
+method gcd(a: int, b: int): int
+begin
+    if b == 0 then gcd := a;
+    else gcd := gcd(b, a % b);
+end;
+
+method main()
+begin
+    print(gcd(84, gcd(30, 18)));
+end;

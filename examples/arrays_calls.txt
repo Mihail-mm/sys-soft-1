@@ -1,0 +1,10 @@
+method update(grid: array[,] of int, handlers, i: int, j: int)
+var
+    row: array[] of int;
+    value;
+begin
+    row := getRow(grid, i);
+    value := handlers[j](row[j], grid[i, j + 1]);
+    grid[i, j] := clamp(value, min(row[]), max(row[]));
+    print(makeTable()[i][j]);
+end;

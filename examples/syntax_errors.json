@@ -1,0 +1,114 @@
+{
+  "type": "Source",
+  "line": 1,
+  "column": 0,
+  "children": [
+    {
+      "type": "FuncDef",
+      "value": "broken",
+      "line": 1,
+      "column": 0,
+      "children": [
+        {
+          "type": "Args",
+          "line": 1,
+          "column": 14,
+          "children": [
+            {
+              "type": "Arg",
+              "value": "items",
+              "line": 1,
+              "column": 14,
+              "children": [
+                {
+                  "type": "ArrayType",
+                  "role": "type",
+                  "value": "1",
+                  "line": 1,
+                  "column": 21,
+                  "children": [
+                    {
+                      "type": "BuiltinType",
+                      "role": "element",
+                      "value": "int",
+                      "line": 1,
+                      "column": 32
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Body",
+          "line": 2,
+          "column": 0,
+          "children": [
+            {
+              "type": "Block",
+              "line": 2,
+              "column": 0,
+              "children": [
+                {
+                  "type": "Error",
+                  "line": 3,
+                  "column": 4
+                },
+                {
+                  "type": "Error",
+                  "line": 4,
+                  "column": 4
+                },
+                {
+                  "type": "Error",
+                  "line": 5,
+                  "column": 4
+                },
+                {
+                  "type": "Error",
+                  "line": 6,
+                  "column": 4
+                },
+                {
+                  "type": "ExprStatement",
+                  "line": 7,
+                  "column": 4,
+                  "children": [
+                    {
+                      "type": "Call",
+                      "line": 7,
+                      "column": 4,
+                      "children": [
+                        {
+                          "type": "Place",
+                          "role": "callee",
+                          "value": "print",
+                          "line": 7,
+                          "column": 4
+                        },
+                        {
+                          "type": "CallArgs",
+                          "line": 7,
+                          "column": 10,
+                          "children": [
+                            {
+                              "type": "String",
+                              "value": "\"after errors\"",
+                              "line": 7,
+                              "column": 10
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
